@@ -56,14 +56,19 @@
         <!-- FORMULARIO -->
         <div class="col-lg-6 bg-white p-5">
 
-            <form method="POST" action="{{ route('login.custom') }}">
+           <form method="POST" action="{{ route('login.custom') }}">
     @csrf
+
+    <!-- BIENVENIDA -->
+    <h2 class="text-center mb-4">Captura de calificaciones</h2>
+    
 
     <!-- Usuario -->
     <div class="mb-3">
         <label class="form-label">Usuario</label>
         <input type="text" name="usuario" class="form-control form-control-lg" required>
     </div>
+
 
     <!-- Contraseña -->
     <div class="mb-4">
